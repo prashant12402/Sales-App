@@ -1,0 +1,104 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	height: 100%;
+	font-family: "Public-sans", sans-serif;
+    background-color: #dadada;
+}
+
+label{
+	color:#0a5a97;
+}
+
+.ubuntu-sans-poopins {
+	font-family: "Public-sans", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 500;
+	font-style: normal;
+	font-variation-settings: "wdth" 100;
+}
+
+.login-card {
+	background: rgba(255, 255, 255, 0.9);
+	padding: 35px 50px;
+	border-radius: 10px;
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+	text-align: center;
+	background-color: #fff;
+	max-width: 100%;
+}
+
+.loginHead{
+	margin-bottom: 15px;
+	color: #0a5a97;
+}
+
+.checkbox-container a {
+	color: #ffff;
+	text-decoration: none;
+}
+
+.checkbox-container a:hover {
+	text-decoration: underline;
+}
+
+button {
+	background: linear-gradient(-45deg, #0a5a97, #48abf7);
+	border:#48abf7;
+	color: white;
+	transition: background-color 0.3s ease;
+}
+
+button:hover {
+	background: #48abf7;
+}
+
+ @media (max-width: 576px) {
+            .login-card {
+                padding: 30px 20px;
+                width: 90%;
+            }
+
+            .login-card img {
+                width: 120px;
+                height: auto;
+                margin-bottom: 10px;
+            }
+
+            .login-card h3 {
+                font-size: 1.5rem;
+            }
+
+            .form-group label {
+                font-size: 1rem;
+            }
+
+            .form-group input {
+                font-size: 1rem;
+            }
+
+            button {
+                font-size: 1rem;
+                padding: 10px 0;
+            }
+        }
+        
+        
+       .footer-logo {
+            position: fixed;
+            bottom: 0px;
+            width:100%;
+            padding-top:5px;
+            text-align: center;
+           background: linear-gradient(-45deg, #0a5a97, #48abf7) !important;
+            color:#fff;
+        }
+        
+        .footer-logo a{
+        color:white;
+        text-decoration:none;
+        }
